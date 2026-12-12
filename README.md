@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://bit.ly/4CEZGNy">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/mohamed-el-zonkorany-41440627a">LinkedIn</a> •
+  <a href="www.linkedin.com/in/mohamed-elzonkorany-41440627a">LinkedIn</a> •
   <a href="https://github.com/Melz67">GitHub</a>
 </p>
 
